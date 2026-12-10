@@ -19,6 +19,9 @@
 
 It builds on `org.flowdigger.antlr` and offers task defaults tailored for `PlSqlLexer`/`PlSqlParser` use cases.
 
+The 1.1.2 build depends on `gradle-antlr-plugin` 1.1.2. Its build checks
+`mavenLocal()` before remote repositories; local artifacts can override published versions.
+
 ## Position in XIR spine
 
 - **Problem solved**: convert PL/SQL implementation assets into deterministic structural observations.

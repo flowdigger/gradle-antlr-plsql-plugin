@@ -5,6 +5,7 @@ pluginManagement {
         includeBuild('../gradle-antlr-plugin')
     }
     repositories {
+        mavenLocal()
         gradlePluginPortal()
         mavenCentral()
     }
